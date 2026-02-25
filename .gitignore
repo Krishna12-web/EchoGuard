@@ -1,0 +1,22 @@
+# Ignore the AI models (Too large for GitHub)
+models/
+
+# Ignore local databases (Privacy)
+*.db
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Build folders
+dist/
+build/
+*.spec
+
+# Ignore temporary audio files
+temp_call.wav
